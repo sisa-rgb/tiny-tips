@@ -1,74 +1,74 @@
-#TINY TIPS – Parenting Support Platform
+# TINY TIPS – Parenting Support Platform
 
 Tiny Tips is a web-based parenting support platform designed to provide simple, friendly, and research-based guidance to parents and caregivers.
 The platform helps families access helpful tips, explore blog posts, and manage parenting-related content in a clean, responsive, and user-friendly environment.
 
-#Project Purpose
+# Project Purpose
 
 The goal of Tiny Tips is to:
 
--   Support parents with evidence-based parenting advice
--   Provide an easy-to-navigate blog system
--   Allow authenticated users to create, manage posts and interact with each other's posts.
--   Deliver a responsive experience across all devices
+- Support parents with evidence-based parenting advice
+- Provide an easy-to-navigate blog system
+- Allow authenticated users to create, manage posts and interact with each other's posts.
+- Deliver a responsive experience across all devices
 
-#Technologies Used
+# Technologies Used
 
 Backend
 
--   Laravel 12 (PHP 8.2)
--   MySQL Database
+- Laravel 12 (PHP 8.2)
+- MySQL Database
 
-##Frontend
+## Frontend
 
--   Vue 3
--   Inertia.js
--   Tailwind CSS
--   Bootstrap
+- Vue 3
+- Inertia.js
+- Tailwind CSS
+- Bootstrap
 
-##Tools & Libraries
+## Tools & Libraries
 
--   Laravel Breeze (Authentication)
--   Vite (Asset bundling)
--   Composer (PHP dependency management)
--   NPM (JavaScript dependency management)
+- Laravel Breeze (Authentication)
+- Vite (Asset bundling)
+- Composer (PHP dependency management)
+- NPM (JavaScript dependency management)
 
-#System Requirements
+# System Requirements
 
 Ensure the following are installed on your system:
 
--   PHP **8.2 or higher**
--   Composer
--   Node.js **18+**
--   NPM
--   MySQL
--   Git
+- PHP **8.2 or higher**
+- Composer
+- Node.js **18+**
+- NPM
+- MySQL
+- Git
 
-#Authentication Features
+# Authentication Features
 
--   User registration and login
+- User registration and login
 
--   Protected dashboard access
+- Protected dashboard access
 
--   Authenticated users can create, edit, and manage posts
+- Authenticated users can create, edit, and manage posts
 
--   Guest users can view public content
+- Guest users can view public content
 
-#Key Pages
+# Key Pages
 
--   Home / Welcome Page
+- Home / Welcome Page
 
--   About Us Page
+- About Us Page
 
--   Blog Posts Listing
+- Blog Posts Listing
 
--   Create & Manage Posts
+- Create & Manage Posts
 
--   User Dashboard
+- User Dashboard
 
--   Login & Registration Pages
+- Login & Registration Pages
 
-#Installation Guide
+# Installation Guide
 
 1.  Clone the repository
 
@@ -117,24 +117,25 @@ npm run dev
 Access The Application at:
 http://localhost:8000
 
-#Project Structure (Overview)
+# Project Structure (Overview)
+
 app/ – Application logic  
 routes/ – Application routes  
 resources/js/ – Vue pages, layouts, and components  
 database/ – Migrations and seeders  
 public/ – Public assets (images, icons, etc.)
 
-#Dependency Management
+# Dependency Management
 
 -PHP dependencies are managed via composer.json
 -JavaScript dependencies are managed via package.json
 
-#Notes
+# Notes
 
 -Ensure .env is correctly configured before running migrations
 -Run npm run dev whenever frontend changes are made
 -The project is responsive and optimized for desktop and mobile screens
 
-#License
+# License
 
 -This project was developed for educational purposes.
